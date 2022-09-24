@@ -18,7 +18,7 @@ Mod Description > The description of this mod.
 
 Titlebar Name > The window application's name when playing this mod. (Appears to the right of the Game Icon)
 
-Choose Game Icon > The window application's icon when playing this mod. (Appears to the left of the Game Icon)
+Choose Game Icon > The window application's icon when playing this mod. (Appears to the left of the Titlebar)
 
 # Characters
 **This is the Characters Tab in the Toolbox**
@@ -33,6 +33,9 @@ Edit > Edit a currently selected Character.
 Delete > Delete a currently selected Character. (NOTE: THIS ACTION IS IRREVERSIBLE)
 
 ## Creating a Character
+**This is the "Create A Character" Tab in the Toolbox**
+![image](https://user-images.githubusercontent.com/77557487/192120018-a4a1cbe2-bc42-4131-bbe4-055c1daf8a73.png)
+
 
 # Mod Info
 
