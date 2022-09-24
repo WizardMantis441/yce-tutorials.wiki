@@ -1,4 +1,4 @@
-# The Basics
+# - The Basics
 
 _Before continuing, make sure you have Developer Mode enabled in_ `Options/Developer Settings/Developer Mode`
 
@@ -40,6 +40,6 @@ Choose Game Icon > The window application's icon when playing this mod. (Appears
 
 
 
-# Current Bugs
+# - Current Bugs
 Down here I will note any issues / problems that happen, as well as possible workarounds if any.
 - When first loading the Toolbox, clicking a different mod doesn't update the name and description.
