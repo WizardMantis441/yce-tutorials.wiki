@@ -8,8 +8,6 @@ Here's a link to the original [Toolbox Wiki](https://github.com/YoshiCrafter29/Y
 **Welcome to the Toolbox, a simplified way of making important features of mods like characters, songs, and stages.**
 ![image](https://user-images.githubusercontent.com/77557487/192114855-5c88075e-6a53-4ac9-a092-114eb12ac4b0.png)
 
-balls
-
 # Making a New Mod
 **This is the New Mod Wizard, which shows after pressing `+ Create New Mod`.**
 ![image](https://user-images.githubusercontent.com/77557487/192116274-0712451b-ac6a-41dc-9c0c-0717032a4dc5.png)
@@ -23,6 +21,18 @@ Titlebar Name > The window application's name when playing this mod. (Appears to
 Choose Game Icon > The window application's icon when playing this mod. (Appears to the left of the Game Icon)
 
 # Characters
+**This is the Characters Tab in the Toolbox**
+![image](https://user-images.githubusercontent.com/77557487/192118806-ea39af34-0820-4ff0-b0e8-2b2aa0a569bb.png)
+
+Preview > When you select a Character, you can preview their animations here.
+
+Create > Create a new Character.
+
+Edit > Edit a currently selected Character.
+
+Delete > Delete a currently selected Character. (NOTE: THIS ACTION IS IRREVERSIBLE)
+
+## Creating a Character
 
 # Mod Info
 
