@@ -1,0 +1,1 @@
+Please use [Yoshi's original documentation](https://yoshicrafter29.github.io/YoshiCrafterEngine-Doc/) as well, this wouldn't be possible without it.
